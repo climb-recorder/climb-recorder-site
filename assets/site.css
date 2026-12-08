@@ -33,6 +33,8 @@ body {
   border-top: 1px solid rgba(127, 127, 127, .35);
 }
 a { text-underline-offset: .17em; }
+.app-store-badge { display: inline-block; }
+.app-store-badge img { display: block; width: auto; height: 40px; }
 a[aria-current="page"] { color: CanvasText; text-decoration-thickness: .12em; }
 a:focus-visible, summary:focus-visible, select:focus-visible, #contact:target {
   outline: 2px solid currentColor;
